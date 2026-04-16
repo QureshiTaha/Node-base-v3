@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "ignoreDeprecations": "6.0",
+    "baseUrl": "./src",
+    "paths": {
+      "#routes/*": ["routes/*"],
+      "#middleware/*": ["middleware/*"],
+      "#controller/*": ["controllers/*"],
+      "#utils/*": ["utils/*"]
+    },
+    "module": "ESNext",
+    "target": "ES2020"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
